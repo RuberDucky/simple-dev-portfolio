@@ -1,0 +1,16 @@
+version: '3.9'
+
+services:
+  web:
+    image: node:20-alpine
+    container_name: ${PROJECT_NAME:-project}
+    working_dir: /app
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - .:/app
+    environment:
+      - NODE_ENV=development
+    command: sh -c "echo 'Installing pnpm...' && npm install -g pnpm && echo 'Removing old node_modules...' && rm -rf node_modules && echo 'Installing dependencies...' && pnpm install --no-frozen-lockfile && echo 'Starting dev server...' && pnpm run dev --hostname 0.0.0.0"
+    stdin_open: true
+    tty: true
