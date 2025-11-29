@@ -32,7 +32,7 @@ export default function Home() {
             <Button size='lg'>View Projects <ArrowRight className='ml-2 h-4 w-4' /></Button>
             <Button size='lg' variant='outline'>Download CV</Button>
           </div>
-          
+
           {/* Stats Section */}
           <div className='grid grid-cols-2 md:grid-cols-4 gap-6 mt-16'>
             {stats.map((stat, index) => (
@@ -50,8 +50,8 @@ export default function Home() {
         <h2 className='text-4xl font-bold text-center mb-12'>About Me</h2>
         <Card className='max-w-4xl mx-auto p-8'>
           <p className='text-lg text-muted-foreground leading-relaxed'>
-            I'm a passionate Full Stack Developer with expertise in building scalable web applications. 
-            With a strong foundation in both frontend and backend technologies, I create seamless user experiences 
+            I'm a passionate Full Stack Developer with expertise in building scalable web applications.
+            With a strong foundation in both frontend and backend technologies, I create seamless user experiences
             and robust server-side solutions. I love solving complex problems and turning ideas into reality through code.
           </p>
         </Card>
